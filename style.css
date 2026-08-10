@@ -521,30 +521,55 @@ nav a:hover::after{
         top:0;
         left:0;
         width:100%;
-        padding:12px 5%;
-        flex-direction:row;
-        justify-content:space-between;
+        padding:10px 16px;
+        display:flex;
         align-items:center;
-        background:rgba(10,10,15,0.95);
+        justify-content:space-between;
+        background:#05070d;
+        border-bottom:1px solid rgba(255,255,255,0.08);
         z-index:1000;
     }
 
+    /* logo + text */
     .logo{
-        font-size:1.1rem;
-        gap:8px;
+        display:flex;
+        align-items:center;
+        gap:10px;
+        flex:1;
+        min-width:0;
     }
 
     .logo-img{
-        width:40px;
-        height:40px;
+        width:42px;
+        height:42px;
+        flex-shrink:0;
     }
 
+    .logo-text{
+        display:flex;
+        flex-direction:column;
+        line-height:1.05;
+    }
+
+    .glow-logo{
+        font-size:1.1rem;
+        font-weight:700;
+    }
+
+    .logo-text span:last-child{
+        font-size:0.8rem;
+        color:#ffffff;
+        font-weight:600;
+    }
+
+    /* menu */
     nav{
         display:flex;
-        flex-wrap:nowrap;
+        align-items:center;
+        gap:14px;
         overflow-x:auto;
-        gap:16px;
         scrollbar-width:none;
+        margin-left:12px;
     }
 
     nav::-webkit-scrollbar{
@@ -553,15 +578,16 @@ nav a:hover::after{
 
     nav a{
         margin:0;
-        font-size:0.9rem;
+        font-size:0.92rem;
         white-space:nowrap;
+        color:#ffffff;
     }
 
+    /* prevent hero from hiding under header */
     .hero{
-        padding-top:100px;
+        padding-top:96px;
     }
 }
-
 @media (max-width:480px){
     .hero-content h1{font-size:2.2rem;}
 
