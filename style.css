@@ -521,59 +521,46 @@ nav a:hover::after{
         top:0;
         left:0;
         width:100%;
-        padding:10px 16px;
+        padding:10px 14px;
         display:flex;
+        flex-direction:column;   /* stack logo and menu */
         align-items:center;
-        justify-content:space-between;
+        justify-content:center;
+        gap:10px;
         background:#05070d;
         border-bottom:1px solid rgba(255,255,255,0.08);
         z-index:1000;
     }
 
-    /* logo + text */
+    /* top row */
     .logo{
         display:flex;
         align-items:center;
+        justify-content:center;
         gap:10px;
-        flex:1;
-        min-width:0;
+        width:100%;
     }
 
     .logo-img{
-        width:42px;
-        height:42px;
+        width:40px;
+        height:40px;
         flex-shrink:0;
     }
 
-    .logo-text{
-        display:flex;
-        flex-direction:column;
-        line-height:1.05;
-    }
-
-    .glow-logo{
-        font-size:1.1rem;
+    .logo-name{
+        font-size:1.2rem;
         font-weight:700;
-    }
-
-    .logo-text span:last-child{
-        font-size:0.8rem;
         color:#ffffff;
-        font-weight:600;
+        white-space:nowrap; /* keep in one line */
     }
 
-    /* menu */
+    /* bottom row menu */
     nav{
+        width:100%;
         display:flex;
-        align-items:center;
-        gap:14px;
-        overflow-x:auto;
-        scrollbar-width:none;
-        margin-left:12px;
-    }
-
-    nav::-webkit-scrollbar{
-        display:none;
+        justify-content:center;
+        gap:20px;
+        flex-wrap:nowrap;
     }
 
     nav a{
@@ -583,9 +570,9 @@ nav a:hover::after{
         color:#ffffff;
     }
 
-    /* prevent hero from hiding under header */
+    /* space below fixed header */
     .hero{
-        padding-top:96px;
+        padding-top:120px;
     }
 }
 @media (max-width:480px){
