@@ -515,29 +515,51 @@ nav a:hover::after{
 }
 
 @media (max-width:768px){
+
     header{
-        flex-direction:column;
-        gap:15px;
-        padding:18px 6%;
+        position:fixed;
+        top:0;
+        left:0;
+        width:100%;
+        padding:12px 5%;
+        flex-direction:row;
+        justify-content:space-between;
+        align-items:center;
+        background:rgba(10,10,15,0.95);
+        z-index:1000;
+    }
+
+    .logo{
+        font-size:1.1rem;
+        gap:8px;
+    }
+
+    .logo-img{
+        width:40px;
+        height:40px;
     }
 
     nav{
         display:flex;
-        flex-wrap:wrap;
-        justify-content:center;
-        gap:14px;
+        flex-wrap:nowrap;
+        overflow-x:auto;
+        gap:16px;
+        scrollbar-width:none;
     }
 
-    nav a{margin:0;}
-
-    .hero-content h1{font-size:2.8rem;}
-    .hero-content h2{font-size:1.3rem;}
-
-    .section{
-        padding:80px 6%;
+    nav::-webkit-scrollbar{
+        display:none;
     }
 
-    .section-title h2{font-size:2rem;}
+    nav a{
+        margin:0;
+        font-size:0.9rem;
+        white-space:nowrap;
+    }
+
+    .hero{
+        padding-top:100px;
+    }
 }
 
 @media (max-width:480px){
